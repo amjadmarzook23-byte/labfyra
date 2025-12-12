@@ -1,3 +1,5 @@
+import java.util.Scanner;
+
 public class Startquiz {
 
     public static boolean startQuiz() {
@@ -9,14 +11,20 @@ public class Startquiz {
 
         int korrekt = 0;
         int totalt = 0;
-
-        for (int i = 0; i < 10; i++) {
-            System.out.println();
-
+for (Word w : quizstart.wordList()) {
+    Scanner scanner = new Scanner(System.in);
+    System.out.println(w.getSwedish());
+    if (scanner.equals(w.getEnglish())) {
+        korrekt++;
+        totalt++;
+        else {
 
         }
+    }
 
-        return false;
+}
+
+        return true;
     }
 
 

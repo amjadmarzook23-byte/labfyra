@@ -1,7 +1,7 @@
 import java.util.ArrayList;
 
 public class quiz {
-    private ArrayList<Word> word = new ArrayList<>();
+    private final ArrayList<Word> word = new ArrayList<>();
     public quiz() {
         createWords();
     }

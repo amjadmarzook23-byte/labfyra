@@ -1,9 +1,9 @@
 public class Word {
-    private String swedish;
-    private String english;
+    private final String swedish;
+    private final String english;
 
 
-    public Word(String word, String translation)
+    public Word(String swedish, String english)
     {
         this.swedish = swedish;
         this.english = english;
