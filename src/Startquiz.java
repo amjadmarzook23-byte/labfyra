@@ -6,8 +6,8 @@ public class Startquiz {
         int korrekt = 0;
         int totalt = 0;
 
-        for (int i = 0; i < Word.size(); i++) {
-Word.current
+        for (int i = 0; i < 10; i++) {
+
 
         }
 
