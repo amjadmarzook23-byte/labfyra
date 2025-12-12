@@ -19,7 +19,7 @@ public class Startquiz {
                 totalt++;
                 System.out.println("korrekt " + korrekt + " av " + totalt + " ord");
             } else {
-                System.out.println("Du svarade på totalt" + totalt + " och hade " + korrekt + " rätt");
+                System.out.println("Du svarade på totalt " + totalt + " och hade " + korrekt + " rätt. välkommen åter!");
                scanner.nextLine();
             }
         }
