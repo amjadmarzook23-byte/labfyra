@@ -26,5 +26,7 @@ public class Startquiz {
                 break;
             }
         }
+        System.out.println("antal word var" + korrekt);
+        System.out.println("antala korrekta svar var" + korrekt);
     }
 }
