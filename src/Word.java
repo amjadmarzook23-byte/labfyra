@@ -7,7 +7,6 @@ public class Word {
     {
         this.swedish = swedish;
         this.english = english;
-
     }
 
 

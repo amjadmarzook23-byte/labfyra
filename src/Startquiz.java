@@ -5,8 +5,6 @@ public class Startquiz {
     public static void startQuiz() {
         quiz quizstart = new quiz();
 
-        System.out.println(quizstart.wordList());
-
         System.out.println("** GLOSÖVNING ENGELSKA");
 
         int korrekt = 0;
@@ -17,12 +15,11 @@ public class Startquiz {
             String answer = scanner.nextLine();
 
             if (answer.equalsIgnoreCase(w.getEnglish())) {
-                System.out.println("Rätt");
                 korrekt++;
                 totalt++;
-                System.out.println("korrekt " + korrekt " av " + totalt " ord");
+                System.out.println("korrekt " + korrekt + " av " + totalt + " ord");
             } else {
-                System.out.println("Du svarade på totalt" + totalt +" och hade " + korrekt " rätt"):
+                System.out.println("Du svarade på totalt" + totalt + " och hade " + korrekt + " rätt");
                scanner.nextLine();
             }
         }
