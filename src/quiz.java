@@ -20,6 +20,7 @@ public class quiz {
 
 
     }
+
     public ArrayList<Word>wordList()
     {
         return word;

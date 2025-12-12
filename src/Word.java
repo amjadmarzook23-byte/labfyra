@@ -20,5 +20,11 @@ public class Word {
     {
         return  english;
     }
+
+    @Override
+    public String toString()
+    {
+        return this.swedish + "svar: " + this.english;
+    }
     }
 

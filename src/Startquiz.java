@@ -1,16 +1,22 @@
 public class Startquiz {
 
-    public void startQuiz() {
+    public static boolean startQuiz() {
+        quiz quizstart = new quiz();
+
+        System.out.println(quizstart.wordList());
+
         System.out.println("** GLOSÖVNING ENGELSKA");
 
         int korrekt = 0;
         int totalt = 0;
 
         for (int i = 0; i < 10; i++) {
-            System.out.println("");
+            System.out.println();
+
 
         }
 
+        return false;
     }
 
 
