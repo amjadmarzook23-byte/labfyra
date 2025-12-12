@@ -18,6 +18,11 @@ public class quiz {
         word.add(new Word("nyckel", "key"));
         word.add(new Word("äpple", "apple"));
 
+
+    }
+    public ArrayList<Word>wordList()
+    {
+        return word;
     }
     }
 
