@@ -11,13 +11,20 @@ public class Startquiz {
 
         int korrekt = 0;
         int totalt = 0;
-for (Word w : quizstart.wordList()) {
+        for (Word w : quizstart.wordList()) {
+            System.out.println(w.getSwedish() + " : ");
+            Scanner scanner = new Scanner(System.in);
+            String answer = scanner.nextLine();
 
-}
-
-    if (scanner.equals(w.getEnglish())) {
-        korrekt++;
-        totalt++;
-        else {
-
+            if (answer.equalsIgnoreCase(w.getEnglish())) {
+                System.out.println("Rätt");
+                korrekt++;
+                totalt++;
+            } else {
+                totalt++;
+                System.out.println("Fel! Rätt svar är: " + w.getEnglish());
+                break;
+            }
         }
+    }
+}
