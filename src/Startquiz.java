@@ -20,13 +20,11 @@ public class Startquiz {
                 System.out.println("Rätt");
                 korrekt++;
                 totalt++;
+                System.out.println("korrekt " + korrekt " av " + totalt " ord");
             } else {
-                totalt++;
-                System.out.println("Fel! Rätt svar är: " + w.getEnglish());
-                break;
+                System.out.println("Du svarade på totalt" + totalt +" och hade " + korrekt " rätt"):
+               scanner.nextLine();
             }
         }
-        System.out.println("antal word var" + korrekt);
-        System.out.println("antala korrekta svar var" + korrekt);
     }
 }
