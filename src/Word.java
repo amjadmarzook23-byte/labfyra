@@ -1,21 +1,23 @@
-public class Card {
-    private String word;
-    private String translation;
+public class Word {
+    private String swedish;
+    private String english;
 
 
-    public Card(String question, String answer)
+    public Word(String word, String translation)
     {
-        this.word = question;
-        this.translation = translation;
+        this.swedish = swedish;
+        this.english = english;
 
     }
-    public String getWord()
-    {
-        return  word;
-    }
-    public String getTranslation()
-    {
-        return translation;
 
+
+    public String getSwedish()
+    {
+        return  swedish;
     }
-}
+
+    public String getEnglish()
+    {
+        return  english;
+    }
+
