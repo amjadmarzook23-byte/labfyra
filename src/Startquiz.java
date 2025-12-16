@@ -1,7 +1,10 @@
 import java.util.Scanner;
 
 public class Startquiz {
-
+    /**
+     * Klassen Startquiz ansvarar för att starta glosförhöret.
+     * Den visar frågor, tar emot användarens svar och räknar resultatet.
+     */
     public static void startQuiz() {
         quiz quizstart = new quiz();
 
@@ -17,8 +20,9 @@ public class Startquiz {
             if (answer.equalsIgnoreCase(w.getEnglish())) {
                 korrekt++;
                 totalt++;
-                System.out.println("korrekt " + korrekt + " av " + totalt + " ord");
+                System.out.println("korrekt! " + korrekt + " av " + totalt + " ord");
             } else {
+                totalt++;
                 System.out.println("Du svarade på totalt " + totalt + " och hade " + korrekt + " rätt. välkommen åter!");
                scanner.nextLine();
             }

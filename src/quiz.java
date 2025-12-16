@@ -1,10 +1,16 @@
 import java.util.ArrayList;
 
 public class quiz {
+    // ArrayList som lagrar alla glosor
     private final ArrayList<Word> word = new ArrayList<>();
+    // Konstruktor som körs när quiz-objekt skapas
     public quiz() {
         createWords();
     }
+    /**
+     * Klassen quiz skapar och lagrar en lista med glosor.
+     * Varje glosa består av ett Word-objekt.
+     */
 
     private void createWords() {
         word.add(new Word("hund", "dog"));
@@ -20,7 +26,7 @@ public class quiz {
 
 
     }
-
+    // Metod som returnerar hela listan med glosor
     public ArrayList<Word>wordList()
     {
         return word;
