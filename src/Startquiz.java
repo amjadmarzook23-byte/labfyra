@@ -5,6 +5,7 @@ public class Startquiz {
      * Klassen Startquiz ansvarar för att starta glosförhöret.
      * Den visar frågor, tar emot användarens svar och räknar resultatet.
      */
+    // Metod som kör hela quizet
     public static void startQuiz() {
         quiz quizstart = new quiz();
 
