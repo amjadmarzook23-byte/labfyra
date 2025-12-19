@@ -5,4 +5,4 @@ public class Main {
         // main metod som bara anropar startquizmetoden
        Startquiz.startQuiz();
         }
-    }
+    } .
